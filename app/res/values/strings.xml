@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hide App Content</string>
+    <string name="description">Adds Hide content / Show content to the app menu in Overview (Moto launcher). A hidden app\'s card shows a placeholder instead of its screen.</string>
+    <string name="hide_content">Hide content</string>
+    <string name="show_content">Show content</string>
+    <string name="content_hidden">App content hidden</string>
+</resources>
