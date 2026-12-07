@@ -79,6 +79,19 @@ provides them at runtime.
 
 ## License
 
-MIT. `app/libxposed-api` is from [libxposed](https://github.com/libxposed/api)
-(Apache 2.0). The eye icons are Google's Material Icons *visibility* and
-*visibility_off* (Apache 2.0).
+Copyright (C) 2026 Henry Tryban
+
+Hide App Content is free software: you can redistribute it and/or modify it under the terms of the
+[GNU General Public License, version 3](LICENSE). Anyone who shares this module or a version of it
+must share its full source under the same license. Versions before this license change (commit
+`a5e9c70` and earlier) were released under the MIT License.
+
+`app/libxposed-api` is from [libxposed](https://github.com/libxposed/api), under the Apache
+License 2.0. It keeps its own license file. The eye icons are Google's Material Icons *visibility*
+and *visibility_off*, under the Apache License 2.0.
+
+### Name
+
+The license covers the code, not the Hide App Content name or its application ID. Use them only to
+refer to this module or in unmodified builds of it. If you publish a modified version, give it a
+different name and application ID so it isn't mistaken for this one.
