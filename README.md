@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Hide App Content icon">
+
 # Hide App Content
 
 An LSPosed module for the Motorola launcher that adds a **Hide content** option
@@ -90,8 +92,8 @@ must share its full source under the same license. Versions before this license 
 License 2.0. It keeps its own license file. The eye icons are Google's Material Icons *visibility*
 and *visibility_off*, under the Apache License 2.0.
 
-### Name
+### Name and icon
 
-The license covers the code, not the Hide App Content name or its application ID. Use them only to
-refer to this module or in unmodified builds of it. If you publish a modified version, give it a
-different name and application ID so it isn't mistaken for this one.
+The license covers the code, not the Hide App Content name, its icon or its application ID. Use them
+only to refer to this module or in unmodified builds of it. If you publish a modified version, give
+it a different name, icon and application ID so it isn't mistaken for this one.
